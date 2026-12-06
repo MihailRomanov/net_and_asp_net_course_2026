@@ -1,4 +1,5 @@
 title = 'Основы .NET, C# и ASP.NET'
+disablePathToLower = true
 
 [module]
 [[module.imports]]
