@@ -10,3 +10,7 @@ BookSection = 'modules'
 [markup]
   [markup.goldmark]
     unsafe = true
+
+[caches]
+  [caches.images]
+    dir = ':cacheDir/images'

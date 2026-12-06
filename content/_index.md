@@ -17,7 +17,7 @@ layout: landing
 ## Модули
 |#|Модуль|Продолжительность недель|
 |--|--|--|
-|01|[Introduction to .Net](./modules/01.-Introduction-to-.Net)| 1 |
+|01|[Introduction to .Net](./modules/01.-Introduction-to-.Net/)| 1 |
 |02|[Стандартные библиотеки .Net](/Modules/02.%20Some%20standard%20libraries/index.md)| 1 |
 |03|[Сборка и обслуживание ПО](/Modules/03.%20Software%20build%20and%20maintenance/index.md)| 2 |
 |04|[Сериализация](/Modules/04.%20Serialization/index.md)| 1 |
