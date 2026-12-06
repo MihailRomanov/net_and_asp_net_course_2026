@@ -15,3 +15,6 @@ BookSection = 'modules'
 [caches]
   [caches.images]
     dir = ':cacheDir/images'
+
+[minify]
+  disableHTML = true
