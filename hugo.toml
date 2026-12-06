@@ -1,0 +1,12 @@
+title = 'Основы .NET, C# и ASP.NET'
+
+[module]
+[[module.imports]]
+  path = 'github.com/alex-shpak/hugo-book'
+
+[params]
+BookSection = 'modules'
+
+[markup]
+  [markup.goldmark]
+    unsafe = true
