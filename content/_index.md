@@ -5,9 +5,9 @@ layout: landing
 # Курс "Основы .NET, C# и ASP.NET" (год проведения 2026-2027)
 
 Записи всех лекций с можно найти в плей-листе:
-- [YouTube](https://www.youtube.com/playlist?list=PLEM3ZGqESlYR39lR6rj4y-suG-bMtUTSK)
-- [VK Video](https://vk.com/video/playlist/871595788_2)
-- [Rutube](https://rutube.ru/plst/660926)
+- [YouTube](https://www.youtube.com/playlist?list=PLbWU-Zxxv-BE)
+- [VK Video](https://vkvideo.ru/playlist/-229732239_1)
+- [Rutube](https://rutube.ru/plst/1956764)
 
 [Памятка как оформлять задания](./docs/practices/)
 
