@@ -23,4 +23,4 @@ bookCollapseSection: true
 
 
 ## Практика
-[Задание "Введение в .NET"](./task_01/)
+[Задание "Введение в .NET"](./task01/)
