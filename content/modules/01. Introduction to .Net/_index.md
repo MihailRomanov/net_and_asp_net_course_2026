@@ -12,14 +12,20 @@ bookCollapseSection: true
 ### Экосистема .Net
 {{< tabs >}}
 {{< tab "Rutube" >}} {{< rutube ff3a11628008cbc0f658fbec7fb5f40e >}} {{< /tab >}}
-{{< tab "VkVideo" >}} {{< vkvideo "oid=-229732239&id=456239018&hd=4" >}} {{< /tab >}}
+{{< tab "VkVideo" >}} {{< vkvideo oid="-229732239" id="456239018" >}} {{< /tab >}}
 {{< tab "YouTube" >}} {{< youtube w2ucHXVWRKY >}} {{< /tab >}}
 {{< /tabs >}}
 
 Презентация: [Экосистема .Net](./01.%20.Net%20Ecosystem.pptx)
 
 ### Среда разработки
-Ожидается в ближайшее время
+{{< tabs >}}
+{{< tab "Rutube" >}} {{< rutube ae0cee423feaf26a993ebcd5df8a9186 >}} {{< /tab >}}
+{{< tab "VkVideo" >}} {{< vkvideo oid="-229732239" id="456239019" >}} {{< /tab >}}
+{{< tab "YouTube" >}} {{< youtube fgeXrRzkxU0 >}} {{< /tab >}}
+{{< /tabs >}}
+
+Презентация: [Экосистема .Net](./02.%20.Net%20Development%20Environment.pptx)
 
 
 ## Практика
