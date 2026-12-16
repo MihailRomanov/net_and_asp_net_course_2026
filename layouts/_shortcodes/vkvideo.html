@@ -5,6 +5,8 @@ Renders an embedded Rutube video.
 @param {bool} [autoplay=false] Whether to automatically play the video. Forces mute to be true.
 @param {string} [class] The class attribute of the wrapping div element. When specified, removes the style attributes from the iframe element and its wrapping div element.
 @param {string} [id] The video id. Optional if the id is the first and only positional argument.
+@param {string} [oid]
+@param {string} [url]
 @param {string} [title] The title attribute of the iframe element. Defaults to "YouTube video".
 
 @returns {template.HTML}
@@ -13,13 +15,15 @@ Renders an embedded Rutube video.
 */}}
 
 
-{{- with $id := or (.Get "id") (.Get 0) }}
+{{- $id := or (.Get "id") "" }}
+{{- $oid := or (.Get "oid") "" }}
+{{- $url := or (.Get "url") "" }}
 
 	{{- /* Set defaults. */}}
 	{{- $allowFullScreen := true }}
 	{{- $autoplay := 0 }}
 	{{- $class := "" }}
-	{{- $title := "YouTube video" }}
+	{{- $title := "VkVideo" }}
 	{{- $iframeAllowList := "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" }}
 
 	{{- /* Get arguments. */}}
@@ -41,8 +45,11 @@ Renders an embedded Rutube video.
 		{{- $iframeAllowList = printf "%s; fullscreen" $iframeAllowList }}
 	{{- end }}
 
+	{{- $url2 := printf "oid=%s&id=%s&hd=4" $oid $id }}
+
+	{{- $url := or $url $url2 }}
 	{{- /* Define src attribute. */}}
-	{{- $src := printf "https://vk.ru/video_ext.php?%s" $id }}
+	{{- $src := printf "https://vk.ru/video_ext.php?%s" $url }}
 	{{- $params := dict
 		"autoplay" $autoplay
 	}}
@@ -73,6 +80,3 @@ Renders an embedded Rutube video.
 			{{- with $iframeStyle }} style="{{ . | safeCSS }}" {{- end }}
 			{{- with $title }} title="{{ . }}" {{- end -}}></iframe>
 	</div>
-{{- else }}
-	{{- errorf "The %q shortcode requires an id argument. See %s" .Name .Position }}
-{{- end }}

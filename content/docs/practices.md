@@ -3,7 +3,7 @@
 Подробно и по шагам смотрим тут (только название группы иное и роль в приглашении **Developer**(!) или выше)
 {{< tabs >}}
 {{< tab "Rutube" >}} {{< rutube "71100800f0e7c3e57fe920ba6e2cf64c/?p=D5vL_4tgNTnOpx9y837beg" >}} {{< /tab >}}
-{{< tab "VkVideo" >}} {{< vkvideo "oid=871595788&id=456239049&hash=a0e0073c673c5f1c&hd=4" >}} {{< /tab >}}
+{{< tab "VkVideo" >}} {{< vkvideo url="oid=871595788&id=456239049&hash=a0e0073c673c5f1c&hd=4" >}} {{< /tab >}}
 {{< tab "YouTube" >}} {{< youtube OuKgQghY8CQ >}} {{< /tab >}}
 {{< /tabs >}}
 
