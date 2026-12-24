@@ -25,7 +25,7 @@ bookCollapseSection: true
 {{< tab "YouTube" >}} {{< youtube fgeXrRzkxU0 >}} {{< /tab >}}
 {{< /tabs >}}
 
-Презентация: [Экосистема .Net](./02.%20.Net%20Development%20Environment.pptx)
+Презентация: [Среда разработки](./02.%20.Net%20Development%20Environment.pptx)
 
 
 ## Практика
