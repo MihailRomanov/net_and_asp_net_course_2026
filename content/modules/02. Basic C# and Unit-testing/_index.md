@@ -11,9 +11,9 @@ bookCollapseSection: true
 ## Лекции
 ### Основы C#
 {{< tabs >}}
-{{< tab "Rutube" >}} {{< rutube q1 >}} {{< /tab >}}
-{{< tab "VkVideo" >}} {{< vkvideo oid="-229732239" id="" >}} {{< /tab >}}
-{{< tab "YouTube" >}} {{< youtube q1 >}} {{< /tab >}}
+{{< tab "Rutube" >}} {{< rutube 29ad7590ac9588360c753f5a90bffd5a >}} {{< /tab >}}
+{{< tab "VkVideo" >}} {{< vkvideo oid="-229732239" id="456239020" >}} {{< /tab >}}
+{{< tab "YouTube" >}} {{< youtube aTl1ugC-jmA >}} {{< /tab >}}
 {{< /tabs >}}
 
 Презентация: [Основы C#](./01.%20C%23%20language%20basic.pptx)
