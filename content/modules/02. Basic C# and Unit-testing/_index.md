@@ -19,7 +19,13 @@ bookCollapseSection: true
 Презентация: [Основы C#](./01.%20C%23%20language%20basic.pptx)
 
 ### Автоматизация тестирования
-Ожидается
+{{< tabs >}}
+{{< tab "Rutube" >}} {{< rutube 0407fa6f7a6ccb801668adfdf2029bc9 >}} {{< /tab >}}
+{{< tab "VkVideo" >}} {{< vkvideo oid="-229732239" id="456239021" >}} {{< /tab >}}
+{{< tab "YouTube" >}} {{< youtube SKVjF9anOzE >}} {{< /tab >}}
+{{< /tabs >}}
+
+Презентация: [Автоматизация тестирования](./02.%20Test%20automation.pptx)
 
 ### Модульные тесты
 Ожидается
